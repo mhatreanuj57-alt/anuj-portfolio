@@ -1,0 +1,8 @@
+{
+  "topic": "Carousel",
+  "setup": "Local portfolio preview with sample project thumbnails",
+  "exercise": "Load a mock carousel with three slides",
+  "expect": "Slides retain their intended order",
+  "variant": "Repeat visit",
+  "verify": "Leave the view and return twice. Check for duplicate items, stale selections and doubled event handlers."
+}

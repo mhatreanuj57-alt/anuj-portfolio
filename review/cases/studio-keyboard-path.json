@@ -1,0 +1,8 @@
+{
+  "topic": "Studio",
+  "setup": "Local portfolio preview with sample project thumbnails",
+  "exercise": "Inspect the monitor tower view",
+  "expect": "Foreground controls remain visible over particles",
+  "variant": "Keyboard path",
+  "verify": "Use only Tab, Shift+Tab and activation keys. Verify visible focus and a route back to the starting control."
+}

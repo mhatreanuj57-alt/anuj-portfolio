@@ -1,0 +1,8 @@
+{
+  "topic": "Gallery",
+  "setup": "Local portfolio preview with sample project thumbnails",
+  "exercise": "Move from the first project to the second",
+  "expect": "Title and artwork identify the same project",
+  "variant": "Repeat visit",
+  "verify": "Leave the view and return twice. Check for duplicate items, stale selections and doubled event handlers."
+}

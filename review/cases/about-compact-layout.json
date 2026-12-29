@@ -1,0 +1,8 @@
+{
+  "topic": "About",
+  "setup": "Local portfolio preview with sample project thumbnails",
+  "exercise": "Navigate through the opening scroll story",
+  "expect": "The introduction remains readable as the scene changes",
+  "variant": "Compact layout",
+  "verify": "At 360 CSS pixels, check that every required action remains reachable without overlapping labels."
+}

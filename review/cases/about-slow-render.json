@@ -1,0 +1,8 @@
+{
+  "topic": "About",
+  "setup": "Local portfolio preview with sample project thumbnails",
+  "exercise": "Navigate through the opening scroll story",
+  "expect": "The introduction remains readable as the scene changes",
+  "variant": "Slow render",
+  "verify": "Throttle CPU before starting. Verify that the initial interaction is handled once and the final result replaces any loading state."
+}

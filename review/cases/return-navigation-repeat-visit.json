@@ -1,0 +1,8 @@
+{
+  "topic": "Return navigation",
+  "setup": "Local portfolio preview with sample project thumbnails",
+  "exercise": "Open a project and navigate back",
+  "expect": "The gallery can be reached again",
+  "variant": "Repeat visit",
+  "verify": "Leave the view and return twice. Check for duplicate items, stale selections and doubled event handlers."
+}

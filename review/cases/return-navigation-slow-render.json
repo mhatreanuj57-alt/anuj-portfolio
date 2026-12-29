@@ -1,0 +1,8 @@
+{
+  "topic": "Return navigation",
+  "setup": "Local portfolio preview with sample project thumbnails",
+  "exercise": "Open a project and navigate back",
+  "expect": "The gallery can be reached again",
+  "variant": "Slow render",
+  "verify": "Throttle CPU before starting. Verify that the initial interaction is handled once and the final result replaces any loading state."
+}

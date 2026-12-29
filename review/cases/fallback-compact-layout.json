@@ -1,0 +1,8 @@
+{
+  "topic": "Fallback",
+  "setup": "Local portfolio preview with sample project thumbnails",
+  "exercise": "View the entry page with WebGL disabled",
+  "expect": "Check that essential portfolio links are still accessible",
+  "variant": "Compact layout",
+  "verify": "At 360 CSS pixels, check that every required action remains reachable without overlapping labels."
+}

@@ -1,0 +1,8 @@
+{
+  "topic": "Contact",
+  "setup": "Local portfolio preview with sample project thumbnails",
+  "exercise": "Inspect the contact destinations without sending anything",
+  "expect": "Link labels identify the correct destination types",
+  "variant": "Slow render",
+  "verify": "Throttle CPU before starting. Verify that the initial interaction is handled once and the final result replaces any loading state."
+}

@@ -1,0 +1,8 @@
+{
+  "topic": "Carousel",
+  "setup": "Local portfolio preview with sample project thumbnails",
+  "exercise": "Load a mock carousel with three slides",
+  "expect": "Slides retain their intended order",
+  "variant": "Magnification",
+  "verify": "At 200% zoom, check that the result and its identifying label remain readable together."
+}

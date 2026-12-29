@@ -1,0 +1,8 @@
+{
+  "topic": "Contact",
+  "setup": "Local portfolio preview with sample project thumbnails",
+  "exercise": "Inspect the contact destinations without sending anything",
+  "expect": "Link labels identify the correct destination types",
+  "variant": "Magnification",
+  "verify": "At 200% zoom, check that the result and its identifying label remain readable together."
+}

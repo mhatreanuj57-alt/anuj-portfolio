@@ -1,0 +1,8 @@
+{
+  "topic": "Fallback",
+  "setup": "Local portfolio preview with sample project thumbnails",
+  "exercise": "View the entry page with WebGL disabled",
+  "expect": "Check that essential portfolio links are still accessible",
+  "variant": "Repeat visit",
+  "verify": "Leave the view and return twice. Check for duplicate items, stale selections and doubled event handlers."
+}

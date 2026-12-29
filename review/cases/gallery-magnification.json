@@ -1,0 +1,8 @@
+{
+  "topic": "Gallery",
+  "setup": "Local portfolio preview with sample project thumbnails",
+  "exercise": "Move from the first project to the second",
+  "expect": "Title and artwork identify the same project",
+  "variant": "Magnification",
+  "verify": "At 200% zoom, check that the result and its identifying label remain readable together."
+}

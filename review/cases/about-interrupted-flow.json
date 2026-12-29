@@ -1,0 +1,8 @@
+{
+  "topic": "About",
+  "setup": "Local portfolio preview with sample project thumbnails",
+  "exercise": "Navigate through the opening scroll story",
+  "expect": "The introduction remains readable as the scene changes",
+  "variant": "Interrupted flow",
+  "verify": "Switch to another view midway and return. Confirm that partial work is never presented as complete."
+}

@@ -1,0 +1,8 @@
+{
+  "topic": "Contact",
+  "setup": "Local portfolio preview with sample project thumbnails",
+  "exercise": "Inspect the contact destinations without sending anything",
+  "expect": "Link labels identify the correct destination types",
+  "variant": "Interrupted flow",
+  "verify": "Switch to another view midway and return. Confirm that partial work is never presented as complete."
+}

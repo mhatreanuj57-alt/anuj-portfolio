@@ -1,0 +1,8 @@
+{
+  "topic": "Contact",
+  "setup": "Local portfolio preview with sample project thumbnails",
+  "exercise": "Inspect the contact destinations without sending anything",
+  "expect": "Link labels identify the correct destination types",
+  "variant": "Keyboard path",
+  "verify": "Use only Tab, Shift+Tab and activation keys. Verify visible focus and a route back to the starting control."
+}

@@ -1,0 +1,8 @@
+{
+  "topic": "Studio",
+  "setup": "Local portfolio preview with sample project thumbnails",
+  "exercise": "Inspect the monitor tower view",
+  "expect": "Foreground controls remain visible over particles",
+  "variant": "Magnification",
+  "verify": "At 200% zoom, check that the result and its identifying label remain readable together."
+}

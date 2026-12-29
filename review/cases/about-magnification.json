@@ -1,0 +1,8 @@
+{
+  "topic": "About",
+  "setup": "Local portfolio preview with sample project thumbnails",
+  "exercise": "Navigate through the opening scroll story",
+  "expect": "The introduction remains readable as the scene changes",
+  "variant": "Magnification",
+  "verify": "At 200% zoom, check that the result and its identifying label remain readable together."
+}

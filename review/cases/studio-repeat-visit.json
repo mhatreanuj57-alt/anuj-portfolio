@@ -1,0 +1,8 @@
+{
+  "topic": "Studio",
+  "setup": "Local portfolio preview with sample project thumbnails",
+  "exercise": "Inspect the monitor tower view",
+  "expect": "Foreground controls remain visible over particles",
+  "variant": "Repeat visit",
+  "verify": "Leave the view and return twice. Check for duplicate items, stale selections and doubled event handlers."
+}

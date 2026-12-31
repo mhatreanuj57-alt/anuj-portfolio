@@ -17,3 +17,9 @@ Check both edge cards can be fully revealed and their links match the visible pr
 View the monitor tower at laptop and phone widths.
 
 Check particles and floating devices do not permanently cover the active monitor text.
+
+## Review Contact links without sending
+
+Inspect each email, phone and social destination using link previews.
+
+Compare the link protocol with its visible label. Stop before placing calls or sending messages.

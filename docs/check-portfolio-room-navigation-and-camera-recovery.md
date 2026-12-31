@@ -23,3 +23,9 @@ Verify the settled room, map indicator and active input controls agree.
 Leave a room after scrolling midway through its content.
 
 Confirm corridor navigation resumes without continuing the previous room animation.
+
+## Resize during travel
+
+Change from landscape to portrait while approaching a doorway.
+
+Verify the camera settles with the intended destination visible and navigation controls onscreen.

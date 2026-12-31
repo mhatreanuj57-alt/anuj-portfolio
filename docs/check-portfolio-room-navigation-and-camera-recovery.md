@@ -11,3 +11,9 @@ Record the nearest door label and check the navigation map can be opened.
 Enter the About room through its door, then revisit through the map.
 
 Compare camera framing and the first visible story element after each transition.
+
+## Test rapid destination changes
+
+Select Gallery and then Studio before the first transition finishes if controls permit.
+
+Verify the settled room, map indicator and active input controls agree.

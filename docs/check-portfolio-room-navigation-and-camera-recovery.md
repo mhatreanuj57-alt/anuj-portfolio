@@ -17,3 +17,9 @@ Compare camera framing and the first visible story element after each transition
 Select Gallery and then Studio before the first transition finishes if controls permit.
 
 Verify the settled room, map indicator and active input controls agree.
+
+## Check the return to the corridor
+
+Leave a room after scrolling midway through its content.
+
+Confirm corridor navigation resumes without continuing the previous room animation.

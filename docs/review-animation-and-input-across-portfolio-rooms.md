@@ -5,3 +5,9 @@
 Scroll forward and backward through the paper airplane story.
 
 Compare airplane position at the same scroll offset and check award cards remain readable.
+
+## Check Gallery edge cards
+
+Navigate from the first project to the last using horizontal movement.
+
+Check both edge cards can be fully revealed and their links match the visible project.

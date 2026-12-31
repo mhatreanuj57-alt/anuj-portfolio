@@ -23,3 +23,9 @@ Check particles and floating devices do not permanently cover the active monitor
 Inspect each email, phone and social destination using link previews.
 
 Compare the link protocol with its visible label. Stop before placing calls or sending messages.
+
+## Check background tab recovery
+
+Switch away during an animation, wait several seconds and return.
+
+Look for large camera jumps or a burst of queued particles on the first visible frame.

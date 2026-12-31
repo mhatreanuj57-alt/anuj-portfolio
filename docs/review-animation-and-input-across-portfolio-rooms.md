@@ -11,3 +11,9 @@ Compare airplane position at the same scroll offset and check award cards remain
 Navigate from the first project to the last using horizontal movement.
 
 Check both edge cards can be fully revealed and their links match the visible project.
+
+## Inspect Studio monitor readability
+
+View the monitor tower at laptop and phone widths.
+
+Check particles and floating devices do not permanently cover the active monitor text.
